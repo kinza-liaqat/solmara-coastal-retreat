@@ -1,4 +1,4 @@
-# Solmara — Private Coastal Retreats
+# Solmara: Private Coastal Retreats
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
@@ -8,7 +8,7 @@
 
 A luxury coastal hotel landing page and booking website for **Solmara**, a private retreat of twelve suites above a secluded cove in Cala Serena, Menorca. The site is built logo-first around a custom arch-and-sun brand mark, with a richer terracotta, sand and cream palette, elegant serif headlines and real photographic imagery throughout.
 
-It is designed the way a hotel client would commission it: one clear goal on every page — reserve a stay — supported by availability checking with itemised pricing, suite and experience catalogues, guest reviews and a booking flow that issues a reference.
+It is designed the way a hotel client would commission it: one clear goal on every page, reserve a stay, supported by availability checking with itemised pricing, suite and experience catalogues, guest reviews and a booking flow that issues a reference.
 
 > Portfolio demo project. Suite, experience, pricing and guest data shown in the interface is sample content created for demonstration.
 
@@ -18,11 +18,11 @@ It is designed the way a hotel client would commission it: one clear goal on eve
 
 ## Screenshots
 
-### Home — landing page and booking bar
+### Home: landing page and booking bar
 
 ![Solmara home page with infinity pool hero and booking bar](screenshots/01-home.png)
 
-### Stays — suite catalogue with filters
+### Stays: suite catalogue with filters
 
 ![Solmara stays page with guest filters, view filter, sort and search](screenshots/02-stays.png)
 
@@ -137,11 +137,11 @@ solmara-coastal-retreat/
 └── screenshots/      # Checked desktop and mobile captures used above
 ```
 
-The application ships as one self-contained `index.html` (about 6.1 MB): styles and scripts are inline and the photographic imagery is embedded as optimised, deduplicated data URIs — each photo is stored once and reused wherever it appears — so the page works from any static host or straight from disk with no asset pipeline. The only external request is the Google Fonts stylesheet for Lora and Karla, with serif and sans fallbacks if it is unavailable.
+The application ships as one self-contained `index.html` (about 6.1 MB): styles and scripts are inline and the photographic imagery is embedded as optimised, deduplicated data URIs, each photo is stored once and reused wherever it appears, so the page works from any static host or straight from disk with no asset pipeline. The only external request is the Google Fonts stylesheet for Lora and Karla, with serif and sans fallbacks if it is unavailable.
 
 ## Author
 
-**Kinza L.** — WordPress Developer specialising in Elementor, WooCommerce and SEO.
+**Kinza L.**: WordPress Developer specialising in Elementor, WooCommerce and SEO.
 
 Top Rated on Upwork · 100% Job Success
 
